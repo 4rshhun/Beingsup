@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beingsup | Wireless Earbuds</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{background:#0f0f0f;color:#fff;}
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+}
+.logo{font-size:24px;font-weight:800;color:#00c896;}
+.hero{
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:center;
+padding:80px 8%;
+gap:60px;
+}
+.hero img{
+max-width:400px;
+width:100%;
+border-radius:20px;
+box-shadow:0 30px 60px rgba(0,0,0,0.6);
+}
+.content{max-width:500px;}
+.content h1{font-size:40px;margin-bottom:15px;}
+.old{color:#888;text-decoration:line-through;}
+.new{font-size:36px;color:#00c896;font-weight:800;margin:10px 0;}
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00c896;
+color:#000;
+font-weight:700;
+border-radius:40px;
+text-decoration:none;
+margin-top:20px;
+transition:0.3s;
+}
+.btn:hover{background:#fff;}
+.features li{margin:8px 0;list-style:none;}
+@media(max-width:768px){
+.hero{flex-direction:column;text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Beingsup</div>
+</header>
+
+<section class="hero">
+<img src="product.jpg" alt="Earbuds">
+
+<div class="content">
+<h1>Premium Wireless Earbuds</h1>
+<p class="old">Rs 4559</p>
+<p class="new">Rs 2499</p>
+
+<ul class="features">
+<li>✔ Deep Bass</li>
+<li>✔ LED Display Case</li>
+<li>✔ Long Battery Backup</li>
+<li>✔ Free Shipping</li>
+</ul>
+
+<a href="checkout.html" class="btn">Proceed to Checkout</a>
+</div>
+</section>
+
+</body>
+</html>
